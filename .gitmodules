@@ -2,3 +2,6 @@
 	path = Talleres/Secuencias-y-Listas-en-Haskell-MATD
 	url = https://github.com/JuanGuayazanC/Secuencias-y-Listas-en-Haskell-MATD.git
 	branch = main
+[submodule "Laboratorios/Simplificar-Secuencias-en-Haskell-MATD"]
+	path = Laboratorios/Simplificar-Secuencias-en-Haskell-MATD
+	url = https://github.com/JuanGuayazanC/Simplificar-Secuencias-en-Haskell-MATD.git
